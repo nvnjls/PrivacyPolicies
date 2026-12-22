@@ -1,14 +1,14 @@
 ---
 layout: cricket
-title: Privacy Policy - Cricket Coach Simulation
-description: Privacy policy for Cricket Coach Simulation
+title: "Privacy Policy - T20 Boss: Cricket Team Manager"
+description: "Scout talent, set fields and win promotion in this T20 cricket manager game."
 ---
 
-# Privacy Policy for Cricket Coach Simulation
+# Privacy Policy for T20 Boss: Cricket Team Manager
 
 **Last updated:** December 22, 2026
 
-Cricket Coach Simulation is developed and published by Casual Block. This policy describes the game in its current development state and the services planned for it.
+T20 Boss: Cricket Team Manager is developed and published by Casual Block. This policy describes the game in its current development state and the services planned for it.
 
 ## Current game data
 
