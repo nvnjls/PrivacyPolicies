@@ -1,5 +1,5 @@
 ---
-layout: default
+layout: cricket
 title: Privacy Policy - Cricket Coach Simulation
 description: Privacy policy for Cricket Coach Simulation
 ---
